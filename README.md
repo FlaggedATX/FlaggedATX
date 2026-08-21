@@ -22,7 +22,7 @@ Linear regression implemented from scratch with Python and NumPy, focused on und
 
 ## Technologies
 
-`Python` · `NumPy` · `Git` · `GitHub`
+`Python` · `NumPy` · `Matplotlib` · `Git` · `GitHub`
 
 ---
 
