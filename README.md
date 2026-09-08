@@ -1,8 +1,10 @@
 # FlaggedATX
 
-Software developer interested in **automation, data, and practical software development**.
+CS student building software around automation, data processing
+and systems.
 
-I build projects to solve specific problems and use them to explore concepts in software engineering, data processing, and machine learning.
+I like taking repetitive or messy real-world problems and turning
+them into small, reliable tools.
 
 ## Projects
 
