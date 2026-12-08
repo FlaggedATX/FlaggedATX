@@ -14,6 +14,9 @@ Desktop application for collecting and processing Brazilian INPI publications, i
 **[RawLinearRegression](https://github.com/FlaggedATX/RawLinearRegression)**
 Linear regression implemented from scratch with Python and NumPy, focused on understanding the underlying mathematics and implementation.
 
+**[CEP-Geofinder](https://github.com/FlaggedATX/cep-geofinder)**
+Data pipeline for importing, geocoding, and spatially querying Brazilian postal codes (CEPs), built with Python, PostgreSQL, and PostGIS.
+
 ## Areas of Interest
 
 * Software Engineering
