@@ -8,13 +8,16 @@ them into small, reliable tools.
 
 ## Projects
 
-**[INPI-MDP_Scrapper](https://github.com/FlaggedATX/INPI-MDP_Scrapper)**
+**[LisBOT](https://github.com/FlaggedATX/LisBOT)**· [Live demo:](https://lis-bot-beta.vercel.app)
+Team project: a chatbot that helps CS students study algorithms by answering questions and writing and correcting pseudocode, from text or photos. Built with Next.js, FastAPI, PostgreSQL, and Gemini with RAG.
+
+**[INPI-MDP_Scrapper:](https://github.com/FlaggedATX/INPI-MDP_Scrapper)**
 Desktop application for collecting and processing Brazilian INPI publications, including patents, trademarks, and industrial designs.
 
-**[RawLinearRegression](https://github.com/FlaggedATX/RawLinearRegression)**
-Linear regression implemented from scratch with Python and NumPy, focused on understanding the underlying mathematics and implementation.
+**[RawLinearRegression:](https://github.com/FlaggedATX/RawLinearRegression)**
+Linear regression with gradient descent, written in pure Python without ML libraries
 
-**[CEP-Geofinder](https://github.com/FlaggedATX/cep-geofinder)**
+**[CEP-Geofinder:](https://github.com/FlaggedATX/cep-geofinder)**
 Data pipeline for importing, geocoding, and spatially querying Brazilian postal codes (CEPs), built with Python, PostgreSQL, and PostGIS.
 
 ## Areas of Interest
