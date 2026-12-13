@@ -8,7 +8,7 @@ them into small, reliable tools.
 
 ## Projects
 
-**[LisBOT](https://github.com/FlaggedATX/LisBOT)**· [Live demo:](https://lis-bot-beta.vercel.app)
+**[LisBOT](https://github.com/FlaggedATX/LisBOT)**· [Live demo:](https://lisb0t.vercel.app)
 Team project: a chatbot that helps CS students study algorithms by answering questions and writing and correcting pseudocode, from text or photos. Built with Next.js, FastAPI, PostgreSQL, and Gemini with RAG.
 
 **[INPI-MDP_Scrapper:](https://github.com/FlaggedATX/INPI-MDP_Scrapper)**
