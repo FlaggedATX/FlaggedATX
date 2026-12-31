@@ -32,6 +32,8 @@ Data pipeline for importing, geocoding, and spatially querying Brazilian postal 
 
 * [LeyckerS/moondownloader #171](https://github.com/LeyckerS/moondownloader/pull/171) — Fixed incorrect documentation regarding the ruff format. Resolved [#79](https://github.com/LeyckerS/moondownloader/issues/79)
 
+* [failsafe-security/artex #37](https://github.com/failsafe-security/artex/pull/37) — Fixes a one-character regex bug that was silently dropping most API URLs.
+
 ## Technologies
 
 `Python` · `NumPy` · `Matplotlib` · `Git` · `GitHub`
